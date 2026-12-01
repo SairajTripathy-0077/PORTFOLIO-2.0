@@ -2,8 +2,8 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-// TODO before deploy: your custom domain. Canonical URLs, sitemap and social previews all use it.
-export const SITE_URL = "https://sairajtripathy.dev";
+// Your live domain. Canonical URLs, sitemap and social previews all use it.
+export const SITE_URL = "https://sairajtripathy.is-a.dev";
 
 export const SITE_NAME = "Sairaj Tripathy";
 export const SITE_DESCRIPTION =
