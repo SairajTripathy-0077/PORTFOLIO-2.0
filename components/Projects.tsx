@@ -87,14 +87,6 @@ const projects: ProjectItem[] = [
     github: gh("Anime-Watchlist"),
     live: "https://otaku-den.netlify.app/",
   },
-  {
-    title: "Vaporwave 1.0",
-    tag: "Previous portfolio",
-    description: "My earlier portfolio, built as a retro vaporwave-styled web OS.",
-    tech: ["TypeScript", "Next.js"],
-    github: gh("PORTFOLIO"),
-    live: "https://sairajtripathy.vercel.app",
-  },
 ];
 
 const collaborations: ProjectItem[] = [

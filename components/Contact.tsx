@@ -4,7 +4,7 @@ import { useState } from "react";
 import { FiMail, FiGithub, FiLinkedin, FiTwitter, FiSend } from "react-icons/fi";
 import { useTheme } from "@/components/Shell";
 
-const EMAIL = "sairajtripathy@gmail.com";
+const EMAIL = "sairajtripathy4@gmail.com";
 
 const Contact = () => {
   const isDark = useTheme() === "dark";
