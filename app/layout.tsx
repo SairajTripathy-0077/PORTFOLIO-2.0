@@ -61,6 +61,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", title: SITE_NAME, description: SITE_DESCRIPTION },
   robots: { index: true, follow: true },
+  verification: { google: "-3QcCJHu63WI3mx7MG6R9RF5krE4Tegc7R55zs8xP3I" },
 };
 
 export default function RootLayout({
